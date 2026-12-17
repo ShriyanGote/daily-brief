@@ -1,0 +1,94 @@
+{
+  "topics": [
+    {
+      "topic": "rail-optimized AI fabric topologies and incast collapse",
+      "domain": "networking",
+      "date": "2026-09-04"
+    },
+    {
+      "topic": "HBM4 stack architecture and the custom logic base die",
+      "domain": "ai-hardware",
+      "date": "2026-09-04"
+    },
+    {
+      "topic": "orbital datacenter thermal rejection math",
+      "domain": "space",
+      "date": "2026-09-04"
+    },
+    {
+      "topic": "UCIe die-to-die interconnect and chiplet protocol layering",
+      "domain": "architecture",
+      "date": "2026-09-08"
+    },
+    {
+      "topic": "roofline model and arithmetic intensity in prefill vs decode",
+      "domain": "inference",
+      "date": "2026-09-08"
+    },
+    {
+      "topic": "GPS spread spectrum: C/A code correlation, jamming vs spoofing",
+      "domain": "signal-processing",
+      "date": "2026-09-08"
+    },
+    {
+      "topic": "PAM4 SerDes, the 9.5dB eye penalty, DSP equalization and KP4 FEC",
+      "domain": "networking-sp",
+      "date": "2026-09-09"
+    },
+    {
+      "topic": "KV cache size math and why GQA/MLA exist",
+      "domain": "inference",
+      "date": "2026-09-09"
+    },
+    {
+      "topic": "grid interconnect queues and gas turbine lead times as AI buildout constraint",
+      "domain": "power",
+      "date": "2026-09-09"
+    },
+    {
+      "topic": "DRAM refresh overhead: tREFI/tRFC and why it scales badly with density",
+      "domain": "architecture",
+      "date": "2026-09-10"
+    },
+    {
+      "topic": "speculative decoding and the acceptance-rate math",
+      "domain": "inference",
+      "date": "2026-09-10"
+    },
+    {
+      "topic": "LSM trees vs B-trees, write amplification and read/space tradeoffs",
+      "domain": "distributed-storage",
+      "date": "2026-09-10"
+    },
+    {
+      "topic": "backside power delivery: IR drop, nTSVs, thermal cost",
+      "domain": "architecture",
+      "date": "2026-12-14"
+    },
+    {
+      "topic": "SIMT lane width: wave32 vs wave64, EXEC masks and ballot portability bugs",
+      "domain": "ai-hardware",
+      "date": "2026-12-14"
+    },
+    {
+      "topic": "single-event upsets, SECDED ECC, scrubbing and TMR math",
+      "domain": "space",
+      "date": "2026-12-14"
+    },
+    {
+      "topic": "remote attestation and delay-based chip geolocation (DICE, RATS, RTT bounds)",
+      "domain": "embedded-security",
+      "date": "2026-12-16"
+    },
+    {
+      "topic": "prefill/decode disaggregation and KV cache transfer (DistServe, Splitwise)",
+      "domain": "inference",
+      "date": "2026-12-16"
+    },
+    {
+      "topic": "SRAM bitcell scaling stall and 3D-stacked SRAM via hybrid bonding",
+      "domain": "architecture",
+      "date": "2026-12-16"
+    }
+  ]
+}

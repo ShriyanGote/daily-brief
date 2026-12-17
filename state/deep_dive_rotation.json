@@ -1,0 +1,36 @@
+{
+  "history": [
+    {
+      "ticker": "AVGO",
+      "date": "2026-09-04"
+    },
+    {
+      "ticker": "ORCL",
+      "date": "2026-09-08"
+    },
+    {
+      "ticker": "MRVL",
+      "date": "2026-09-09"
+    },
+    {
+      "ticker": "MU",
+      "date": "2026-09-10"
+    },
+    {
+      "ticker": "NBIS",
+      "date": "2026-12-14"
+    },
+    {
+      "ticker": "AMD",
+      "date": "2026-12-16"
+    }
+  ],
+  "next_candidates": [
+    "CRWD",
+    "PLTR",
+    "CDNS",
+    "SNDK",
+    "INTC",
+    "PANW"
+  ]
+}

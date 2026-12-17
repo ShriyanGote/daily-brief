@@ -1,0 +1,25 @@
+{
+  "timestamp": "2026-12-16T23:45:00-08:00",
+  "session": "post-close Wednesday; MU reports Dec 17 AMC",
+  "headlines": [
+    "Dec 16 close: S&P 6974.08 +1.17%, Nasdaq 23448.50 +1.48%, Dow 47916.42 +0.43%, SOX ~+6% all 30 up",
+    "Dec 15: S&P -1.30% to 6893.46",
+    "AMD +9.3% to $454.45; MU +7.9% on reported $8.5B Apple supply deal; NVDA +3.4% off lowest close since May 2025; NBIS +9% despite Baird downgrade to Neutral PT $110",
+    "Chip rally on Beijing account of Trump-Xi G20 dinner re more chip exports; WH unconfirmed",
+    "10Y 4.899% +6bp, 2Y 4.708%, VIX 23.77",
+    "Nov retail sales flat (cons flat), control +0.7% vs +0.4%",
+    "Nov PPI -0.1% m/m, 5.7% y/y from 6.3%, core 4.9%",
+    "ORCL FQ2 rev $22.1B +38%, EPS $2.04, RPO $638B down $26B, $42B new OCI contracts",
+    "TSMC CoWoS roadmap: 24 HBM5E stacks, 34x HBM BW 2024-2029",
+    "Broadcom ~25% TSMC CoWoS (~460k wafers) single report",
+    "FY27 NDAA: AI Overwatch Act, Chip Security Act, MATCH Act",
+    "Starship Flight 16 targeting Dec 20",
+    "Pending: MU Dec 17 AMC (guide $61.5B, GM 86.25%), triple witching Dec 18, NKE this week, trade truce deadline Jan 10"
+  ],
+  "deep_dive": "AMD",
+  "new_names_shown": [
+    "SNPS",
+    "ONTO",
+    "CRDO"
+  ]
+}
